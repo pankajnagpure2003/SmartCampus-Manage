@@ -1,0 +1,76 @@
+.faculty-container {
+  padding: 30px;
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+}
+
+.faculty-container h1 {
+  margin-bottom: 20px;
+}
+
+.faculty-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.faculty-form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.faculty-form button {
+  background: linear-gradient(135deg,#06b6d4,#3b82f6);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.faculty-form button:hover {
+  transform: scale(1.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th {
+  background: #1e293b;
+  color: white;
+}
+
+table th,
+table td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+table button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+table button:first-child {
+  background: orange;
+  color: white;
+}
+
+table button:last-child {
+  background: red;
+  color: white;
+}

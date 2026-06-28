@@ -1,0 +1,142 @@
+/* 🌈 PAGE BACKGROUND */
+body {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🧊 MAIN CONTAINER */
+.attendance-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  animation: fadeIn 0.6s ease;
+}
+
+/* 🎯 HEADING */
+.attendance-container h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* 📊 TABLE */
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* 🔥 TABLE HEADER */
+.attendance-table th {
+  background: rgba(255,255,255,0.25);
+  color: white;
+  padding: 14px;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* ROW */
+.attendance-table td {
+  padding: 12px;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  transition: 0.3s;
+}
+
+/* ✨ HOVER EFFECT */
+.attendance-table tr:hover {
+  background: rgba(255,255,255,0.15);
+  transform: scale(1.01);
+}
+
+/* ✅ STATUS */
+.status-present {
+  color: #4ade80;
+  font-weight: bold;
+}
+
+.status-absent {
+  color: #f87171;
+  font-weight: bold;
+}
+
+/* 📊 PERCENTAGE SECTION */
+.percentage-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.percentage-section h3 {
+  color: white;
+}
+
+/* 🔥 PROGRESS BAR */
+.progress-bar {
+  width: 100%;
+  height: 30px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+/* 💥 PROGRESS FILL */
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #06b6d4);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  line-height: 30px;
+
+  border-radius: 20px;
+  animation: growBar 1s ease-in-out;
+}
+
+/* 🎬 ANIMATION */
+@keyframes growBar {
+  from {
+    width: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .attendance-container {
+    padding: 15px;
+  }
+
+  .attendance-table th,
+  .attendance-table td {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .attendance-container h2 {
+    font-size: 22px;
+  }
+}

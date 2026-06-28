@@ -1,0 +1,28 @@
+.fees-container {
+  padding: 30px;
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+}
+
+.fees-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.fees-form input,
+.fees-form select {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+}
+
+.fees-form button {
+  background: #06b6d4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}

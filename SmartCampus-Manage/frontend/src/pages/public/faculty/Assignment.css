@@ -1,0 +1,41 @@
+.assignment-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  color: white;
+}
+
+.assignment-container h2 {
+  text-align: center;
+}
+
+.assignment-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.assignment-container input,
+.assignment-container textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.assignment-container button {
+  padding: 10px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.assignment-card {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+}

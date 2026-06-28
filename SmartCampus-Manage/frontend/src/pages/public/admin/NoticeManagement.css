@@ -1,0 +1,15 @@
+.notice-container {
+  padding: 30px;
+  background: #111827;
+  min-height: 100vh;
+  color: white;
+}
+
+.notice-container button {
+  padding: 10px 20px;
+  background: cyan;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}

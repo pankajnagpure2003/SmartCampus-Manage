@@ -1,0 +1,12 @@
+.dashboard-layout {
+  display: flex;
+}
+
+.main {
+  flex: 1;
+  background: #f8fafc;
+}
+
+.content {
+  padding: 20px;
+}

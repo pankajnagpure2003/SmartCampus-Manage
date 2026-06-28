@@ -1,0 +1,71 @@
+.course-container {
+  padding: 30px;
+  min-height: 100vh;
+  background: #111827;
+  color: white;
+}
+
+.course-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.course-form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+.course-form button {
+  background: linear-gradient(135deg,#8b5cf6,#06b6d4);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.course-form button:hover {
+  transform: scale(1.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th {
+  background: #1e293b;
+  color: white;
+}
+
+table th,
+table td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+table button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+table button:first-child {
+  background: orange;
+  color: white;
+}
+
+table button:last-child {
+  background: red;
+  color: white;
+}

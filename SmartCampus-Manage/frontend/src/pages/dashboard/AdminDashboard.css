@@ -1,0 +1,152 @@
+.admin-container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e293b, #334155);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+.logo h2 {
+  margin-bottom: 5px;
+}
+
+.logo p {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar ul li:hover,
+.sidebar ul .active {
+  background: #1e293b;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  background: #f8fafc;
+  border-radius: 20px;
+  margin: 10px;
+  padding: 20px;
+}
+
+/* TOPBAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.top-actions input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.btn {
+  margin-left: 10px;
+  padding: 8px 12px;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+/* CALENDAR */
+.calendar {
+  flex: 3;
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.date {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.date:hover {
+  background: #111827;
+  color: white;
+}
+
+/* EVENTS */
+.events {
+  flex: 1;
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.event-card {
+  background: white;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.event-card span {
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .admin-container {
+    flex-direction: column;
+  }
+}
